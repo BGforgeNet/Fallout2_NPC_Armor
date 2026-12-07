@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 3.8
+
+- Sfall updated to 4.5.2.
+
 ## Version 3.7
 
 - Sfall updated to 4.5.1.
